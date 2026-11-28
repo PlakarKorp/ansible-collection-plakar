@@ -1,10 +1,14 @@
-objects: {}
+objects:
+  role: {}
 plugins:
   become: {}
   cache: {}
   callback: {}
   cliconf: {}
   connection: {}
+  eda_event_filter: {}
+  eda_event_source: {}
+  filter: {}
   httpapi: {}
   inventory: {}
   lookup: {}
@@ -24,11 +28,26 @@ plugins:
       name: connector
       namespace: ''
       version_added: 0.9.1
+    data_class:
+      description: Manage the data classes of a Plakar organization
+      name: data_class
+      namespace: ''
+      version_added: 0.10.0
+    environment:
+      description: Manage the environments of a Plakar organization
+      name: environment
+      namespace: ''
+      version_added: 0.10.0
     grant:
       description: Manage role grants in a Plakar organization
       name: grant
       namespace: ''
       version_added: 0.9.1
+    integration:
+      description: Install Plakar integrations from the catalog
+      name: integration
+      namespace: ''
+      version_added: 0.10.0
     inventory:
       description: Manage Plakar inventories
       name: inventory
@@ -79,6 +98,16 @@ plugins:
       name: restore
       namespace: ''
       version_added: 0.9.1
+    schedule:
+      description: Manage scheduled Plakar tasks
+      name: schedule
+      namespace: ''
+      version_added: 0.10.0
+    secret_provider:
+      description: Manage Plakar secret providers
+      name: secret_provider
+      namespace: ''
+      version_added: 0.10.0
     store:
       description: Manage Plakar stores
       name: store
@@ -92,5 +121,6 @@ plugins:
   netconf: {}
   shell: {}
   strategy: {}
+  test: {}
   vars: {}
-version: 0.9.1
+version: 0.10.0
